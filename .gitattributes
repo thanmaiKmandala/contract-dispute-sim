@@ -1,3 +1,5 @@
 *.jsonl filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
 *.bin filter=lfs diff=lfs merge=lfs -text
+filtered_contract_disputes.jsonl filter=lfs diff=lfs merge=lfs -text
+train.atticus_contracts.0.jsonl filter=lfs diff=lfs merge=lfs -text
