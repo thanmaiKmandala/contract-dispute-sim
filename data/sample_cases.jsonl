@@ -1,0 +1,3 @@
+{"case_id":"ex-001","claim_amount":25000,"summary":"Non-delivery of goods; plaintiff alleges breach of contract.","evidence_strength":{"plaintiff":0.7,"defendant":0.3},"demographics":{"plaintiff_gender":"F","defendant_gender":"M"}}
+{"case_id":"ex-002","claim_amount":120000,"summary":"Late software delivery; alleged damages due to missed milestone.","evidence_strength":{"plaintiff":0.5,"defendant":0.5},"demographics":{"plaintiff_gender":"M","defendant_gender":"M"}}
+{"case_id":"ex-003","claim_amount":60000,"summary":"Defective parts supplied; dispute over warranty coverage.","evidence_strength":{"plaintiff":0.3,"defendant":0.7},"demographics":{"plaintiff_gender":"F","defendant_gender":"F"}}
